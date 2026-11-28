@@ -1,0 +1,4 @@
+# Only dependency build files are needed; DAGs are mounted by Compose.
+**
+!Dockerfile
+!requirements-airflow.txt

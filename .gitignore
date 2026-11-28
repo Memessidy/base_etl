@@ -1,3 +1,13 @@
+#Project
+data/
+logs/
+
+.idea/
+.env.*
+!.env.example
+!.env.template
+/config/airflow.cfg
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +231,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local configuration and backups containing credentials
+.env.*
+!.env.example
+!.env.template
+.local-backups/

@@ -1,0 +1,3 @@
+# Extra packages for all Airflow containers (not the local Windows .venv).
+# Add package==version below, then rebuild the Airflow image.
+duckdb==2.0.1
